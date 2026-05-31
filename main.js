@@ -1,1 +1,1 @@
-window.alert("Hello from me wep")
+window.alert("Hello from me web");
